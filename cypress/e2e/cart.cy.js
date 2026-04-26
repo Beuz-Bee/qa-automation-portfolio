@@ -1,20 +1,22 @@
+import loginPage from '../pages/LoginPage'
+import cartPage from '../pages/CartPage'
+
 describe('Cart Test', () => {
 
   beforeEach(() => {
-    cy.login()
+    loginPage.login('standard_user', 'secret_sauce')
   })
 
   it('Ajouter un produit au panier', () => {
 
-    cy.get('[data-test="add-to-cart-sauce-labs-backpack"]').click()
+    cartPage.addBackpackToCart()
 
-    cy.get('.shopping_cart_badge')
-      .should('be.visible')
-      .and('contain', '1')
+    cartPage.checkCartBadge(1)
 
-    cy.get('.shopping_cart_link').click()
+    cartPage.goToCart()
 
-    cy.contains('Sauce Labs Backpack').should('be.visible')
+    cartPage.verifyProductInCart('Sauce Labs Backpack')
+
   })
 
 })

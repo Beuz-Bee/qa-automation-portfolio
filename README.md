@@ -1,5 +1,9 @@
 # 🧪 QA Automation Portfolio – Cypress (POM)
 
+## 📸 Aperçu
+
+![Cypress Test](https://docs.cypress.io/img/logo/cypress-logo-dark.png)
+
 ## 🚀 Présentation
 
 Projet d'automatisation de tests E2E réalisé avec Cypress sur le site SauceDemo.
@@ -35,6 +39,15 @@ Ce projet utilise le **Page Object Model (POM)** pour une architecture maintenab
 * Vérification message de confirmation
 
 ---
+
+## 🧠 Compétences démontrées
+
+- Automatisation de tests E2E
+- Cypress
+- Page Object Model (POM)
+- Structuration de projet QA
+- Assertions et validation UI
+- Git & GitHub
 
 ## 🧱 Architecture
 
